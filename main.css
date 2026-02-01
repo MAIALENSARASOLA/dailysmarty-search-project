@@ -1,0 +1,87 @@
+/* Configuración para que 1rem sea 10px, como en el video */
+html {
+    font-size: 62.5%; 
+    font-family: 'Lato', sans-serif;
+    box-sizing: border-box;
+}
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: inherit;
+}
+
+/* Clase base que se repite en las dos páginas */
+.container {
+    display: grid;
+    justify-items: center;
+}
+
+/* Estilos de la Home - aquí uso margin-top porque me quedaba muy arriba */
+.container-homepage {
+    height: 100vh;
+    align-items: center;
+    margin-top: 4rem;
+}
+
+/* Ajuste del logo para que no se vea gigante */
+.homepage-logo img {
+    width: 10.5rem;
+}
+
+/* La barra de búsqueda - me costó que se viera el icono de la lupa */
+.homepage-search-bar input {
+    width: 66vw;
+    height: 11.8rem;
+    font-size: 2rem;
+    font-family: 'Font Awesome 5 Free', 'Lato', sans-serif;
+    font-weight: 900;
+    padding-left: 2.5rem;
+    border: none;
+    border-radius: 0.5rem;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    color: #585858;
+}
+
+.homepage-search-bar input:focus {
+    outline: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.homepage-search-bar p {
+    color: #b3b3b3;
+    font-size: 1.4rem;
+    text-align: right;
+    margin-top: 1.5rem;
+}
+
+/* Grid de los posts - lo hice con auto-fit para que sea responsivo */
+.recent-posts-wrapper {
+    margin-top: 5rem;
+}
+
+.recent-posts-heading {
+    color: #2660f3;
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.recent-posts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    grid-gap: 3rem;
+    width: 66vw;
+}
+
+.recent-post-title {
+    color: #535353;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+.recent-post-category {
+    color: #999;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
