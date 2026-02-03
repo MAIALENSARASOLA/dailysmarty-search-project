@@ -1,0 +1,9 @@
+NOTAS CSS (Maialen)
+
+SCSS vs CSS: Básicamente es CSS pero con esteroides. Lo mejor es el nesting (meter unas etiquetas dentro de otras) y q puedes usar variables para no volverte loca buscando colores luego. Ahorra mil líneas.
+
+Variables ($): Súper útil. Guardas el color o la font ahí y si luego te dicen q el rojo no gusta, lo cambias en un sitio y se cambia en toda la web. Se pone el $ delante y ya.
+
+Mixins (@include): Son como funciones/atajos. Si siempre usas el mismo código para centrar con flex, te haces un mixin y lo llamas con @include. Te evita el "copia-pega" de siempre.
+
+Unidad fr: Es de Grid. Significa "fracción". Si pones 1fr y 2fr, el espacio se divide en 3 y la segunda columna pilla el doble que la primera. Fácil.
