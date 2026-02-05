@@ -1,0 +1,83 @@
+/* MIS APUNTES DE GRID:
+   No olvidar que el "display: grid" se pone en el contenedor de fuera.
+   La unidad fr es para las partes que sobran. */
+
+body {
+    padding: 20px;
+    font-family: sans-serif; /* Pongo esta por defecto */
+}
+
+/* El 1: mitad y mitad */
+.gridOne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid black;
+}
+
+/* El 2: tres columnas (1+1+2 = 4 trozos) */
+.gridTwo {
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+}
+.rojo { background: red; color: white; }
+.azul { background: blue; color: white; }
+.caja-amarilla { background: yellow; }
+
+/* El 3: Dos filas horizontales */
+.gridThree {
+    display: grid;
+    grid-template-rows: 1fr 3fr;
+    width: 500px;
+    height: 300px;
+}
+.parte-foto img {
+    width: 500px;
+    height: 225px;
+    object-fit: cover; /* Para que la foto no se vea estirada y fea */
+}
+
+/* El 4: Caja verde con grid dentro */
+.gridFour {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    width: 500px;
+    background: green;
+    color: white;
+}
+/* Selecciono por ID como pide Carlos */
+#grid-anidado-maialen {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid white;
+}
+
+/* El 5: Fotos con proporciones */
+.gridFive {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+}
+.dos-fotos {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Una foto el doble que la otra */
+}
+.dos-fotos img {
+    height: 200px;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* El 6: Icono y fuente de Google */
+.gridSix {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    width: 500px;
+    background: #e0e0e0; /* Un gris clarito */
+    align-items: center;
+}
+.letra-google {
+    font-family: 'Roboto', sans-serif;
+}
+.gridSix i {
+    font-size: 30px;
+    padding-left: 20px;
+}
